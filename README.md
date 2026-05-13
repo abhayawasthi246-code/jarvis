@@ -1,3 +1,4 @@
 # jarvis
 ai setup 
-author - abhay awasthi 
+author - abhay 
+ 
